@@ -1,0 +1,60 @@
+/* Estilos personalizados para combinar el diseño de las propuestas */
+
+/* Color de fondo y tipografía */
+body {
+    background-color: #f8f9fa; /* Color de fondo claro */
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo del encabezado para que se parezca al diseño original */
+.header .navbar {
+    background-color: #007bff !important; /* Azul primario */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal del CV */
+.main-title {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+/* Estilo para las tarjetas de las secciones */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Estilo para los ítems de experiencia */
+.experience-item {
+    border-left: 3px solid #007bff;
+    padding-left: 15px;
+}
+
+/* Iconos de tecnología */
+.icon-tech {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Estilo del pie de página */
+.footer {
+    background-color: #343a40 !important; /* Gris oscuro */
+}
+
+.social-icons a i {
+    font-size: 1.5rem;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover i {
+    color: #007bff;
+}
+
+/* Estilos para el portafolio */
+.portfolio-item img {
+    height: 200px; /* Altura fija para las imágenes del portafolio */
+    object-fit: cover;
+}
